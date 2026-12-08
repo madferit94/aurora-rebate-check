@@ -1,0 +1,14 @@
+.git
+.claude
+.codex
+.agents
+.axhub
+coordination
+01_참가자_배포용
+# 배포와 관계없는 루트의 별도 작업 폴더(내용 미열람). REL-P01
+.hiring-panel
+**/node_modules
+app/test
+.env
+.env.*
+!.env.example

@@ -1,0 +1,2 @@
+ar_id|agency_id|customer_id|invoice_date|due_date|amount_krw|outstanding_krw|aging_days
+DEMO-AR01|DEMO-02|DEMO-CUSTOMER-01|2025-12-15|2026-01-15|1500000|850000|167

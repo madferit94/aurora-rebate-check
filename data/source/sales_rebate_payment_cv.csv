@@ -1,0 +1,5 @@
+rebate_id|agency_id|period_ym|sales_performance_krw|rebate_amount_krw|approval_status|approver|payment_date
+DEMO-R01|DEMO-01|2026-06|30000000|1500000|미지급|NONE|NONE
+DEMO-R02|DEMO-02|2026-06|18000000|900000|미지급|NONE|NONE
+DEMO-R03|DEMO-03|2026-06|24000000|1200000|미지급|NONE|NONE
+DEMO-R04|DEMO-04|2026-06|22000000|1100000|미지급|NONE|NONE

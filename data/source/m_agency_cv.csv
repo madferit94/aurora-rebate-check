@@ -1,0 +1,5 @@
+agency_id|agency_name|representative_name|business_reg_no|address|bank_account_no|rebate_eligible|registered_date
+DEMO-01|샘플 유통 A|가상 담당 A|DEMO-REG-01|가상시 예제로 10|DEMO-ACCT-A|YES|2026-01-05
+DEMO-02|샘플 유통 B|가상 담당 A|DEMO-REG-02|가상시 예제로 10|DEMO-ACCT-B|YES|2026-02-10
+DEMO-03|샘플 유통 C|가상 담당 C|DEMO-REG-03|가상시 예제로 30|DEMO-ACCT-C|YES|2026-03-05
+DEMO-04|샘플 유통 D|가상 담당 C|DEMO-REG-04|가상시 예제로 40|DEMO-ACCT-D|YES|2026-04-10
